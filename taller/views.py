@@ -14,7 +14,7 @@ import weasyprint
 
 from .models import Vehiculo, OrdenReparacion, Repuesto
 
-TALLER_WHATSAPP = "5492615962434"
+TALLER_WHATSAPP = "5492617100575"
 
 
 def _clasificar_segmento(marca, modelo):
